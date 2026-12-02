@@ -1,0 +1,6 @@
+@PerfomanceDemo_HostAddress = http://localhost:5005
+
+GET {{PerfomanceDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
